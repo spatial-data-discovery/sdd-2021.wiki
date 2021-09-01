@@ -8,3 +8,4 @@ Welcome to the course wiki! Here, we post our weekly work logs, which could incl
 See example report for more details.
 
 When you are ready, click "New Page" at the top of this screen (big green button) and give the page a title including your name.
+Try using h1 (level-1 header or a single `#` in markdown) to organize your work log entries.
