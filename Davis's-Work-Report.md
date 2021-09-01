@@ -1,6 +1,6 @@
 # 2021-09-01 | First Day of Classes
 
-## Summary of Work
+### Summary of Work
 
 * Over the "big picture" of the class
 * Review the [syllabus][syllabus] and [schedule][schedule]
@@ -8,7 +8,7 @@
 * Mention the Slack channel and Google Form
 * Begin registering students in our GitHub developers team
 
-## Overview of Tasks
+### Overview of Tasks
 
 1. The big picture.
 
@@ -34,14 +34,14 @@
     Now's the time to get everyone added to our F21 - Developers team on GitHub.
     Once you're in, you have write access to our two repositories and you can join the discussions.
 
-## Up Next
+### Up Next
 
 1. Next week, we make sure everyone is on GitHub and we take a look at the first Sandbox Challenge (**update to schedule**).
     This includes cloning repositories to your local computer and/or editing files on the repository.
 2. We will also take a look at the plain text file and why it contributes to sustainable authorship.
 3. If time allows, we'll do an exercise on markdown editing and rendering.
 
-## Question of the Week: Getting Started.
+### Question of the Week: Getting Started.
 
 A new semester in a new classroom.
 I'm excited about ISC 1111, which has a dynamic table layout that might actually be better for discussions that our old home in Small Hall.
