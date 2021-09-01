@@ -6,3 +6,5 @@ Welcome to the course wiki! Here, we post our weekly work logs, which could incl
 * calendar or checklist or prioritized list of upcoming tasks
 
 See example report for more details.
+
+When you are ready, click "New Page" at the top of this screen (big green button) and give the page a title including your name.
