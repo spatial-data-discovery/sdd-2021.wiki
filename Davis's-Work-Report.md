@@ -43,9 +43,10 @@
 
 ### Question of the Week: Getting Started.
 
+Not so much a question, but a state of being.
 A new semester in a new classroom.
 I'm excited about ISC 1111, which has a dynamic table layout that might actually be better for discussions that our old home in Small Hall.
-
+I am also excited to see us roll over 1000 commits to our organization website.
 
 [syllabus]: https://spatial-data-discovery.github.io/syllabus.html
 [schedule]: https://spatial-data-discovery.github.io/schedule.html
