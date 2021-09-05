@@ -1,4 +1,4 @@
-**September 5th 2021**
+# **September 5th 2021**
 * Spent time trying to figure out how GitHub works
 * Took the quiz
 * Read the syllabus again
