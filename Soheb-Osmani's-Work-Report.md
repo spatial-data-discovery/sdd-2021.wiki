@@ -1,4 +1,6 @@
-### Summary 09/06/2021
+### 09/06/2021
+
+### Summary
 This past week was the start of Fall 21. After many semesters of virtual classes we are finally back in person. For Spatial Data Discovery I completed the weekly assignments, discussion questions, and the quiz. 
 
 
