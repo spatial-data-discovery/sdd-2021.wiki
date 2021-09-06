@@ -4,4 +4,4 @@
 
 ### Up Next
 
-### Question of the Week: What is spatial?
+
