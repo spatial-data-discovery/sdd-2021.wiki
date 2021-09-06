@@ -11,7 +11,7 @@ This past week was the start of Fall 21. After many semesters of virtual classes
    *  Took the quiz 
       * (15 min)
    *  Completed the Sandbox assignment
-      *(30 mins)
+      * (30 mins)
 
 
 ### Up Next
