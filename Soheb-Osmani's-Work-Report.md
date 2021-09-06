@@ -5,13 +5,13 @@ This past week was the start of Fall 21. After many semesters of virtual classes
 
 
    *  Read the HBR Article 
-      * (~15 min)
+      * (~ 15 min)
    *  Posted on discussion board 
-      * (~60 mins)
+      * (~ 60 mins)
    *  Took the quiz 
-      * (15 min)
+      * (~ 15 min)
    *  Completed the Sandbox assignment
-      * (30 mins)
+      * (~ 30 mins)
 
 
 ### Up Next
