@@ -1,8 +1,8 @@
-##Upcoming:
+## Upcoming:
 * Quiz 3
 * Disc 3
 
-##History:
+## History:
 
 ### Sept 7th, 2021:
 * **Completed Quiz 1**
