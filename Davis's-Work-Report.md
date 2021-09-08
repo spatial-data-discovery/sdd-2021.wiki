@@ -32,7 +32,7 @@
     - Commit
     - Push
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Git_data_flow.png/1001px-Git_data_flow.png)
+![Figure by Lbhtw licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.en)](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Git_data_flow.png/1001px-Git_data_flow.png)
 
 ### Up Next
 
