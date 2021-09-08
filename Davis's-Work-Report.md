@@ -2,7 +2,36 @@
 
 ### Summary
 
+* plain text demo
+* intro to markdown
+* os environs, repo cloning, and the git workflow
+
 ### Overview
+
+* Demo
+
+    In this demo, we take a look at some classic file formats and see what they look like from the perspective of a plain text editor and start the discussion on what "sustainable authorship" means. This prompts this week's discussion topic and ties into the readings.
+
+* MD
+
+    Markdown (MD) is written in plain text, just like computer code. Also like computer code, MD has semantics and syntax. I review simple guidelines on how to style your plain text documents using MD. Similar still to computer code, MD has an interpreter (called the renderer), which takes what you write in MD and converts it to a stylistically pleasing format (typically HTML, where we get most of our information, but could also be PDF, Word processor, etc.). We take a look at StackEdit, an in-browser MD editor and renderer.
+
+* Environments
+
+    While optional, creating environment variables on your computer speeds up accessing specific files and folders. See our course website's [Methods Resource](https://spatial-data-discovery.github.io/resources-methods.html) for more info.
+
+* Git
+
+    We talked about what is Git (see also supplemental readings on the course calendar) and briefly walked through the workflow (see also [here](https://spatial-data-discovery.github.io/learning-git.html):
+
+    - Clone
+    - Config
+    - Pull
+    - Edit / create
+    - Stage
+    - Commit
+    - Push
+
 
 ### Up Next
 
