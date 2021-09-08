@@ -1,4 +1,4 @@
-# 2021-09-06 | First Full Week
+# 2021-09-06 | First Full Week of Classes
 
 ### Summary
 
@@ -8,19 +8,19 @@
 
 ### Overview
 
-* Demo
+1. Demo
 
     In this demo, we take a look at some classic file formats and see what they look like from the perspective of a plain text editor and start the discussion on what "sustainable authorship" means. This prompts this week's discussion topic and ties into the readings.
 
-* MD
+2. MD
 
     Markdown (MD) is written in plain text, just like computer code. Also like computer code, MD has semantics and syntax. I review simple guidelines on how to style your plain text documents using MD. Similar still to computer code, MD has an interpreter (called the renderer), which takes what you write in MD and converts it to a stylistically pleasing format (typically HTML, where we get most of our information, but could also be PDF, Word processor, etc.). We take a look at StackEdit, an in-browser MD editor and renderer.
 
-* Environments
+3. Environments
 
     While optional, creating environment variables on your computer speeds up accessing specific files and folders. See our course website's [Methods Resource](https://spatial-data-discovery.github.io/resources-methods.html) for more info.
 
-* Git
+4. Git
 
     We talked about what is Git (see also supplemental readings on the course calendar) and briefly walked through the workflow (see also [here](https://spatial-data-discovery.github.io/learning-git.html):
 
@@ -32,10 +32,23 @@
     - Commit
     - Push
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Git_data_flow.png/1001px-Git_data_flow.png)
 
 ### Up Next
 
+- [ ] Review GitHub discussion.
+- [ ] Review the work log (Wiki).
+- [ ] Assign "About the Coder" webpage (in MD).
+- [ ] Our first in-class discussion.
+
 ### Question of the Week: What is spatial?
+
+These weekly questions are supposed to tie into our discovery project.
+Now that we have one week in the books thinking about "what is spatial" (see [Disc 1](https://github.com/orgs/spatial-data-discovery/teams/f21-developers/discussions/2)), what do you think about "spatial" data?
+
+Go back to what you found interesting in Discussion 1. Is there anything you can find "spatial" about it?
+
+---
 
 # 2021-09-01 | First Day of Classes
 
