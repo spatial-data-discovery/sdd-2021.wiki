@@ -4,6 +4,11 @@
 
 ## History:
 
+### Sept 8th, 2021:
+##### Question of the Week:
+
+
+
 ### Sept 7th, 2021:
 * **Completed Quiz 1**
 * **Completed Quiz 2**
