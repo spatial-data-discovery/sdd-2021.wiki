@@ -1,7 +1,24 @@
 # 09/08/2021 - Weeks 1 & 2
 
 ### Summary of Work
+* [Goldsberry](https://hbr.org/2013/09/teaching-and-learning-visualiz) reading
+* Quiz 1
+* Sandbox 1
+* [Tenen & Wythoff](https://programminghistorian.org/en/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown) and [Lowndes readings](https://www.nature.com/articles/s41559-017-0160)
+* Quiz 2
 
 ### Overview of Tasks
+* *Goldsberry Reading*: This reading discussed the importance of spatial thinking and how it has been a lacking part of the education system for a while. There is a lot to be learned from the pre-computing era, and lacking this knowledge can lead to scientists lacking the crucial spatial thinking and spatial reasoning skills to accompany the new data visualization techniques provided by computing.  
+* *Quiz 1*: After completing the Goldsberry reading I attempted this quiz twice until I got a perfect score. 
+* *Sandbox 1*: I created a script to add two numbers that are entered on the command line using Python's sys library. 
+* *Tenen & Wythoff and Lowndes Readings*: These readings discussed the importance of sustainable authorship and demonstrated a real-life application in the Lowndes reading. It stressed the importance of using simple formats, such as plain text formats, to communicate findings with others to increase the ease of access and sustainability of any documents people share with the world. There has always been a struggle to communicate scientific findings to the public, so using simple formats that don't require software to read, and are platform-independent, are a great step to making this process easier and more accessible for everyone. 
+* *Quiz 2*: After completing the two readings for this week, I attempted the quiz twice until I got a perfect score
 
 ### Next Steps
+* Discussion 2 post
+* The "About" Page
+* Utility script
+
+### Question(s) of the Week: 
+1. **What is spatial?**: In the first discussion I mentioned that I have an interest in, and am currently involved in Ultimate Frisbee. While analysis would usually involve crunching numbers, I do believe there could be some spatial analysis of the field. It could be especially useful to analyze where on the field the most scores and turnovers occur, as this could help teams develop a "smarter" offensive plan (according to the data). I think it is very important to expand our view of what counts as "spatial data", as it can be more than looking at data about the earth's surface. 
+2. **Getting Started**: Everything has been going great so far, and I look forward to the rest of the semester!
