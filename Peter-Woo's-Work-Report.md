@@ -6,7 +6,7 @@
 
 ### Up Next
 
-### Question of the Week: What is spatial?
+### Question of the Week
 
 # 2021-09-01 | First Day of Classes
 
@@ -16,4 +16,4 @@
 
 ### Up Next
 
-### Question of the Week: What is spatial?
+### Question of the Week
