@@ -36,6 +36,7 @@
 
 ### Up Next
 
+- [ ] Review Git workflow.
 - [ ] Review GitHub discussion.
 - [ ] Review the work log (Wiki).
 - [ ] Assign "About the Coder" webpage (in MD).
