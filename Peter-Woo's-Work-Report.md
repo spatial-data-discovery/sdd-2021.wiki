@@ -1,4 +1,4 @@
-# 2021-09-06 | First Full Week
+# 2021-09-06 
 
 ### Summary
 
@@ -6,14 +6,10 @@
 
 ### Up Next
 
-### Question of the Week
-
-# 2021-09-01 | First Day of Classes
+# 2021-09-01 
 
 ### Summary
 
 ### Overview
 
 ### Up Next
-
-### Question of the Week
