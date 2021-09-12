@@ -2,14 +2,32 @@
 
 ### Summary
 
-### Overview
+* Created this work report wiki and began documenting tasks
+* Read [Tenen & Wythoff (2014)](https://programminghistorian.org/en/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown) and [Lowndes et. al. (2017)](https://www.nature.com/articles/s41559-017-0160)
+* First in-person discussion
+* Completed Quiz 2
+
+### Overview and Reflection 
+
+The reading on sustainable authorship was very interesting. I've always hated using Microsoft Office due to its unnecessary complexity and (sometimes) poor compatibility across platforms. I first came across Markdown with Reddit, and began to appreciate it ever since. I remember writing a paper for the first time in college using LaTeX and loving the way it looked and the control I had over its formatting. I definitely agree with the sentiment that sustainable authorship is something that is necessary, especially in an age where things become obsolete very quickly.
 
 ### Up Next
+
 
 # 2021-09-01 
 
 ### Summary
 
-### Overview
+* Got more familiar with Git and Github
+* Joined the F21 developers team on Github and the Slack team
+* Read [Goldsberry (2013)](https://hbr.org/2013/09/teaching-and-learning-visualiz)
+* Completed Quiz 1 
+
+###  Overview and Reflection
+
+We went through the syllabus and began getting acclimated to using git in a local environment with command lines. It's still very new to me as I've only used Github in an online setting, and it is probably going to take a while for me to get used to it. 
 
 ### Up Next
+
+* First in-class discussion
+* Sandbox 1
