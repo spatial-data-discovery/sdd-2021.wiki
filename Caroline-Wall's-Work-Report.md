@@ -1,3 +1,25 @@
+### 9/12/21 - Week 2
+
+#### Summary
+* Lowndes et al. reading (~40 mins)
+* Sandbox 1 (~15 mins)
+* Quiz 2 (~25 mins)
+* Discussion 2 post (~40 mins)
+* Created "About the Coder" file (~15 mins)
+
+#### Overview
+This week, I spent the majority of my time going through and taking notes on the Lowndes reading and contributing to Discussion 2. Therefore, my main focus was on sustainable authorship and the practices of documentation, version control, and more. I also learned about plain text and became more comfortable with both Markdown and Git through Sandbox 1 and the creation of my "About the Coder" page. I was able to go over some of these concepts by repeating Quiz 2 until I received a score of 100.
+
+#### Question of the Week: What is spatial?
+Spatial is anything pertaining to space. As everything exists in space, everything is spatial, as it is a particular way of understanding or visualizing the objects and phenomena around us. As explored in Discussion 1, we can connect a spatial aspect to much of the data of which we are interested.
+
+#### Up Next
+* Utility script
+* Podcast
+* Update "About" page
+* Discussion 3
+* Quiz 3
+
 ### 9/6/21 - Week 1
 
 #### Summary
