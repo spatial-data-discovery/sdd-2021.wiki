@@ -13,6 +13,9 @@ The reading on sustainable authorship was very interesting. I've always hated us
 
 ### Up Next
 
+* Discussion 3
+* About the Coder
+
 
 # 2021-09-01 
 
