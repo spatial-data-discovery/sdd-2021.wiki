@@ -1,4 +1,6 @@
-# Summary of Work
+
+
+## Summary of Work
 
 * Went to class
 * Read syllabus
@@ -8,7 +10,7 @@
 * Worked on Sandbox
 * Quiz 1 
 
-# Overview of Tasks
+## Overview of Tasks
 1. Went to class
 
 This was my first class in the Fall 2021 semester— felt good to be back in-person. Room was easy to find, and I liked that it was a small class. 
@@ -39,7 +41,7 @@ before, not on the day of. So I got the sandbox done early! It wasn't hard, nor 
 
 Quiz 1 was good and relatively easy. I got a 100. However, I admit, I did google the Git question as we hadn't talked about it in class yet
 
-# Up Next
+## Up Next
 1. Finish up next week's readings
 2. Participate in discussion
 3. Work Journal 2
