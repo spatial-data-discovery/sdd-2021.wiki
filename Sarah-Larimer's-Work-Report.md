@@ -18,6 +18,8 @@
 
 **Question: What is spatial data?**
 
+Spatial data is data that has some spatial component to it. I've come to realize that this doesn't just have to be maps and geographical information. Spatial data is any data that contains information about where things are in space or where they are relative to others. 
+
 # Week 1 (Sept. 1)
 
 **Summary:**
@@ -34,3 +36,5 @@
 3. Become more familiar with the git workflow 
 
 **Question: Getting started**
+
+I feel prepared to take on this class! I have never used git or markdown before so I am a little nervous about being successful. But I really enjoy how these skills are things we will need after we graduate
