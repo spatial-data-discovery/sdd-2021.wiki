@@ -32,3 +32,16 @@ ________________
 What is spatial?
 
 Spatial is a facet of an object that includes some sort of area. 
+
+***
+
+### Date: 9/13/2021
+
+**Summary:**
+
++ I put the file resnet50_flowering_or_not.py in the scripts folder of the master branch of the main page website. It took lots of tinkering to make it user friendly in the command line by including input lines to change model parameters.
+
+**In the future:**
+
++ Think about the question I want to ask for my project or what data I want to work with still
++ Put model data in some repository that can be accessed by people who want to use my code.
