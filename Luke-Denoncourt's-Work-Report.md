@@ -45,3 +45,15 @@ Spatial is a facet of an object that includes some sort of area.
 
 + Think about the question I want to ask for my project or what data I want to work with still
 + Put model data in some repository that can be accessed by people who want to use my code.
+
+*** 
+
+### Date: 9/15/2021
+
+**Summary:**
+
++ I placed the sample data for the resnet50_flowering_or_not.py file in my google drive and make the link sharable to everyone. To keep it simple I have the .py print the link and then ask for an input when they have downloaded the data. I tried using many different tools such as wget or gdrive or gpower and many others but none of them seemed to work at all or easily, so this was the easiest implementation for others to use from what I can provide.
+
+**In the future:**
+
++ Think about the question I want to ask for my project or what data I want to work with still
