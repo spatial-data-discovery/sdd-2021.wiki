@@ -4,6 +4,11 @@
 
 ## History:
 
+### Sept 14th, 2021:
+* Created Utility Script
+* Created Podcast
+* Finished about page (for now)
+
 ### Sept 11th, 2021:
 ##### Question of the Week:
 1) Spatial data is useful, information-dense, and when assembled into a nice chart or image, even beautiful. If we didn't have maps, we would quite literally be lost. If it weren't for our satellites in the sky, we wouldn't know just how devastating deforestation has been in the Amazon rainforest. If it weren't for our vast social networks, news (and fake news...) about COVID wouldn't have spread nearly as fast. Spatial data is just, so important, that I really don't think we could live without it. 
