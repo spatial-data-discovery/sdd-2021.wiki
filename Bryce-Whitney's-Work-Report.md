@@ -1,3 +1,26 @@
+# 09/15/2021 - Week 3
+
+### Summary of Work
+* Discussion 2
+* The"About" Page
+* Utility Script
+
+### Overview of Tasks
+* *Discussion 2*: I Made a post on GitHub talking about my thoughts on sustainable authorship based on the [Tenen & Wythoff](https://programminghistorian.org/en/lessons/sustainable-authorship-in-plain-text-using-pandoc-and-markdown) and [Lowndes readings](https://www.nature.com/articles/s41559-017-0160). 
+* *The "About" Page*: I created my "About" page, which included a picture of the W&M Ultimate Team, my bio, and a list of my hobbies. I went back and added my script and the accompanying code later. 
+* *Utility Script*: I created and published my utility script `randomPassword.py`. It generates a random password of a given length, with the option to set a random seed for reproducibility purposes. I then updated `scripts/README.md` to reflect the script I added. 
+
+
+### Next Steps
+* Utility Script Podcast
+* Discussion 3
+* Quiz 3
+* Consider Topics for the Project
+
+### Question of the Week:
+N/A
+
+
 # 09/08/2021 - Weeks 1 & 2
 
 ### Summary of Work
