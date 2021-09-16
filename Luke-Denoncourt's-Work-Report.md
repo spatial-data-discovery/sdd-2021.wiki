@@ -57,3 +57,10 @@ Spatial is a facet of an object that includes some sort of area.
 **In the future:**
 
 + Think about the question I want to ask for my project or what data I want to work with still
+
+**Question of the week:** 
+
+What is utility?
+
+Utility means serving some sort of use or function. 
+
