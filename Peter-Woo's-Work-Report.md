@@ -5,6 +5,7 @@
 * Finished sandbox challenge 1
 * Practiced using Git 
 * Completed Quiz 3 
+* Created the About the Coder page 
 
 ### Overview and Reflection
 
