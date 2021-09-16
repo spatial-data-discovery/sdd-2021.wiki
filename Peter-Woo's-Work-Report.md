@@ -1,3 +1,17 @@
+# 2021-09-13
+
+### Summary
+
+* Finished sandbox challenge 1
+* Practiced using Git 
+* Completed Quiz 3 
+
+### Overview and Reflection
+
+I feel like I've gotten more familiar with using Git and the general workflow. I've completed sandbox 1 without having to go on the webpage and manually editing through the website, and it was a good learning experience. I'm looking forward to becoming more familiar with it in the future as we spend more time with it in class. 
+
+# Up Next 
+
 # 2021-09-06 
 
 ### Summary
