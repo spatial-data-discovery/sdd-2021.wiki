@@ -1,3 +1,21 @@
+# Sept. 17th, 2021
+
+### Weekly activity log
+* created utility script (~1 hour)
+* created and posted podcast (~10 min)
+* updated About Me page to include utility script (~15 min)
+* posted discussion 3 (~10 min)
+* quiz 3 (~20 min)
+
+### Activity summary
+My utility script stitches together two or more images that have overlapping areas. This is a utility script because it is a short piece of code that can help you do something faster on the computer. It took me a little bit to figure out where everything had to be edited and added and then pushed correctly onto GitHub. 
+
+### Up next
+1. Reading Schwarze 
+2. Discussion 4
+3. Quiz 4
+
+----------------
 # Sept. 10th, 2021
 
 ### Weekly activity log
