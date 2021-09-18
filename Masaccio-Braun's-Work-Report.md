@@ -4,9 +4,10 @@
 
 * Tenen & Wythoff reading (~ 35 min)
 * Lowndes et al. reading (~25 min)
-* Sandbox 1 challenge (~5 min)
-* Discussion 2 questions (~45 min)
+* Sandbox 1 (~5 min)
+* Discussion 2 (~45 min)
 * "About the Coder" webpage (~20 min)
+* Quiz 1 (~15 min)
 
 ### Activity Summaries
 
@@ -30,7 +31,41 @@
 
     Created about-mbraun.Rmd file.  Wrote the heading information, which contained the title, name, date edited, and semester.  Wrote the bio information, which contained education, organizations, hobbies, and interests.  Pushed file to remote repository.
 
+6. Quiz 1
+
+    Answered questions.
+
 ### Up Next
 
 - [ ] Utility script
 - [ ] Discussion 3 reading(s) and questions
+- [ ] Quiz 2
+
+
+# 2021-09-13 | Week 2
+
+### Activity Log
+
+* Utility script and podcast (~2 hr)
+* Discussion 3 (~10 min)
+* Quiz 2 (~20 min)
+
+### Activity Summaries
+
+1. Utility Script & Podcast
+
+    Created the create_corpus.py file.  Inserted the block of code into the about-mbraun.Rmd file to update my "About the Coder" webpage.  Created the mbraun-create-corpus-audio.mp4a file and uploaded it to Google Drive.
+
+2. Discussion 3
+
+    Posted link to create_corpus.py and answered questions. 
+
+3. Quiz 2
+
+    Answered questions.
+
+
+### Up Next
+
+- [ ] Discussion 4 reading(s) and questions
+- [ ] Quiz 3
