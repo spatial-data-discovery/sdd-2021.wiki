@@ -1,3 +1,24 @@
+### 9/18/21 - Week 3
+
+#### Summary
+* Created utility script (~1.5 hrs)
+* Recorded podcast (~20 mins)
+* Quiz 3 (~15 mins)
+* Discussion 3 post (~15 mins)
+* Updated About page (~5 mins)
+* Schwarze reading (~15 mins)
+
+#### Overview
+This week, I spent the majority of my time working on my utility script. I focused on making sure it worked as intended as well as having clear and proper documentation. I also got more practice with Git, as I created an issue for my utility script and addressed the issue in my commit. I also spent time writing out and recording my podcast in order to properly explain the purpose of my script. I updated my About page to include my utility script and a link to download it. Finally, I completed the usual tasks of the week, including completing Quiz 3 and Discussion 3 and the reading for Tuesday.
+
+#### Question of the Week: What is utility?
+Utility is a focus on function. It is about completing one specific job in the best way possible or available, putting usefulness before everything else.
+
+#### Up Next
+* Discussion 4
+* Quiz 4
+* Sandbox 2
+
 ### 9/12/21 - Week 2
 
 #### Summary
