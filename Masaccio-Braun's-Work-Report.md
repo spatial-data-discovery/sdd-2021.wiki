@@ -1,3 +1,32 @@
+# 2021-09-13 | Week 2
+
+### Activity Log
+
+* Utility script and podcast (~2 hr)
+* Discussion 3 (~10 min)
+* Quiz 2 (~20 min)
+
+### Activity Summaries
+
+1. Utility Script & Podcast
+
+    Created the create_corpus.py file.  Inserted the block of code into the about-mbraun.Rmd file to update my "About the Coder" webpage.  Created the mbraun-create-corpus-audio.mp4a file and uploaded it to Google Drive.
+
+2. Discussion 3
+
+    Posted link to create_corpus.py and answered questions. 
+
+3. Quiz 2
+
+    Answered questions.
+
+
+### Up Next
+
+- [ ] Discussion 4 reading(s) and questions
+- [ ] Quiz 3
+
+
 # 2021-09-06 | Week 1
 
 ### Activity Log
@@ -41,31 +70,3 @@
 - [ ] Discussion 3 reading(s) and questions
 - [ ] Quiz 2
 
-
-# 2021-09-13 | Week 2
-
-### Activity Log
-
-* Utility script and podcast (~2 hr)
-* Discussion 3 (~10 min)
-* Quiz 2 (~20 min)
-
-### Activity Summaries
-
-1. Utility Script & Podcast
-
-    Created the create_corpus.py file.  Inserted the block of code into the about-mbraun.Rmd file to update my "About the Coder" webpage.  Created the mbraun-create-corpus-audio.mp4a file and uploaded it to Google Drive.
-
-2. Discussion 3
-
-    Posted link to create_corpus.py and answered questions. 
-
-3. Quiz 2
-
-    Answered questions.
-
-
-### Up Next
-
-- [ ] Discussion 4 reading(s) and questions
-- [ ] Quiz 3
