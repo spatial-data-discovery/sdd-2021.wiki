@@ -1,7 +1,27 @@
+# Week 3 (Sept. 13) 
+
+**Summary:**
+*Explored utility scripts*
+
+**What I did this week:**
+
+1. Uploaded my utility script to the repository
+2. Learned how to create my own branch and merge it back to master
+3. Recorded a podcast of me explaining my script and added it to the Google Drive
+4. Wrote a post for Discussion 3 
+
+**What I will do next week** 
+1. Quiz 3
+2. Discussion 4
+3. Continue to familiarize myself with GitHub
+
+**Question: What is Utility?**
+
+After looking through my classmates scripts, I realized that utility has a broad definition. For example something could have utility if it helps solve a problem, or does some sort of calculation or task. But utility isn't always just about work. For some people, having utility could be just adding something fun into their life. 
+
 # Week 2 (Sept. 6)
 
 **Summary:**
-
 *Became more familiar with the git workflow and how to add my files to the repository*
 
 **What I did this week:**
