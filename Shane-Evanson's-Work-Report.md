@@ -1,6 +1,7 @@
 ## Upcoming:
-* Quiz 3
-* Disc 3
+* Quiz 4
+* Disc 4
+* QOTW
 
 ## History:
 
