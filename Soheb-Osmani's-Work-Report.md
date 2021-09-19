@@ -24,10 +24,7 @@ Utility is most often described as being useful. Something that can provide bene
 
 
 
-
-
-
-
+***
 
 ### 09/13/2021
 
@@ -54,6 +51,8 @@ The definition of spatial is having or occupying space. I think in our context i
 
 "The process of examining the locations, attributes, and relationships of features in spatial data through overlay and other analytical techniques in order to address a question or gain useful knowledge. Spatial analysis extracts or creates new information from spatial data".
 
+
+***
 
 
 ### 09/06/2021
