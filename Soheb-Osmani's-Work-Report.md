@@ -1,3 +1,27 @@
+###09/13/2021
+
+###Summary
+This past week was very busy as its the middle of job application time. This has meant I have been spread thin across many areas and will be left to play catch up the following weeks. For Spatial Data Discovery I did the readings, prepared for the discussion, and read more about GitHub.
+
+* SandBox Activity 
+ * (~35 mins)
+* Tenen & Wythoff (2014) 
+ * (~50 mins)
+* Lowndes et al. (2017) 
+ * (~65 mins)
+* Misc Class work
+ * (~70mins)
+
+### Up Next
+
+* The following weeks will be very busy for me and I will need to do a lot of catching up. 
+* There is a chance we wont have class and will need to work remotely for the week. 
+* I need to develop a better plan to focus on the work in my free time because currently I'm getting crushed.
+
+
+
+
+
 ### 09/06/2021
 
 ### Summary
