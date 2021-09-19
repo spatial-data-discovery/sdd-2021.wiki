@@ -1,6 +1,6 @@
-###09/13/2021
+### 09/13/2021
 
-###Summary
+### Summary
 This past week was very busy as its the middle of job application time. This has meant I have been spread thin across many areas and will be left to play catch up the following weeks. For Spatial Data Discovery I did the readings, prepared for the discussion, and read more about GitHub.
 
 * SandBox Activity 
