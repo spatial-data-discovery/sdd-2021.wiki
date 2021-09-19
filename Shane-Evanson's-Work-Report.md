@@ -4,6 +4,10 @@
 
 ## History:
 
+### Sept 19th, 2021:
+* Completed Disc 3, by reviewing another person's utility script
+* Completed Quiz 3
+
 ### Sept 14th, 2021:
 * Created Utility Script
 * Created Podcast
