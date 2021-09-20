@@ -27,3 +27,33 @@
 - [ ] Create utility scripts
 - [ ] Create podcast
 - [ ] Complete quiz 1 & 2
+
+# 2021-09-20 | Third Full Week of Classes
+
+### Summary 2
+
+* Utility Script
+* Utility Script Podcast
+* Quizzes
+* Discussion 3
+
+### Overview
+
+1. Utility Script + Podcast
+
+    I created a utility script called [food_from_calories.py](https://github.com/spatial-data-discovery/spatial-data-discovery.github.io/blob/master/scripts/food_from_calories.py) that suggests a food to eat to meet your daily caloric needs based on your total daily needs and the amount of calories that have already been consumed. I also uploaded an MP3 file explaining the use and implementation of this script.
+
+2. Quizzes
+
+    I completed quizzes 1 and 2 this week. 
+
+3. Discussion 3
+
+    I completed the discussion 3 issue on our repository 
+
+### Up Next
+
+- [ ] Google Earth
+- [ ] Discussion 4
+- [ ] Quiz 3
+
