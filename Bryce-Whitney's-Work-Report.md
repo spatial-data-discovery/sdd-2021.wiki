@@ -18,7 +18,7 @@
 * Consider Topics for the Project
 
 ### Question of the Week:
-N/A
+**What is Utility:** I believe utility refers to something that is useful or beneficial to one's life. Something that provides utility will make one's life easier, oftentimes helping them to accomplish tasks in a more efficient, less effort-intensive, manner. An example of this could be college notebooks. These provide students a place where they can write notes, and don't have to worry about keeping track of all the different pages and organizing them. This is already done for them, allowing students to focus more on the subject, and less on making sure they don't lose some of their notes. 
 
 
 # 09/08/2021 - Weeks 1 & 2
