@@ -1,3 +1,17 @@
+# **September 19th 2021**
+* Spent more time trying to figure out how GitHub works. Planning to go to office hours and ask about it.
+* Made the about page. Have yet to publish the page.
+
+**Explanation of Activities**
+I had a very busy week with my other classes. I got much less done for this class than I had hoped. I plan on working more this week and going to office hours.
+
+**Upcoming tasks**
+* Figure out publishing "About" Page
+* Utility Script
+* Quiz 3
+* Utility Script
+* Discussion 3 
+
 # **September 12th 2021**
 * Spent more time trying to figure out how GitHub works. Still not super confident in my ability.
 * Took quiz 2, have yet to submit.
