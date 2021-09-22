@@ -1,3 +1,50 @@
+# Week 3
+
+## Summary of Work
+
+* Class Zoom 
+* Utility Script 
+* Podcast
+* Updated "About" Page
+* Discussion 3
+* Quiz 3 
+
+## Overview of Tasks
+1. Class Zoom 
+
+    Attended class through zoom ! It was weird to be back on zoom after going back in-person, but all went very well. 
+
+2. Utility Script
+
+    I used one of the first scripts I ever wrote for a class, so it was pretty simple. But I found it more "utilizable" than more complex codes I wrote-- even if in a very simple sense. The code just puts unique words in a word bank, which is something I found very helpful when I was learning English for the first time. 
+
+3. Podcast
+
+    Recorded a short podcast about my utility script. I thought this would take longer, but after I wrote down the points I wanted to say, it was pretty easy to record. 
+
+4. Updated "About" Page
+
+    I updated the "about" Rmd page with my new script, as well as with a link to my script. I also fixed my avatar image link, as it wasn't showing up the first time. Now I want to make it smaller..
+
+5. Discussion 3
+
+    I did discussion 3 by submitting my podcast as well as listening to some others and trying the scripts. I responded to the four questions.
+
+6. Quiz 3 
+
+    Did quiz 3! I continue to get a better sense of how quizzes accumulate. I --sadly-- did not get a perfect score on my first try this time. I re-did the quiz one more time but I still got one question wrong. I'll try to get all questions right before attempting Quiz 4 next week.
+
+## Up Next 
+
+1. Do DISCUSSION 4
+2. Re-do Quiz 3
+3. Fix "about" page image size
+4. Try to preview .Rmd file on my own
+5. Sandbox 2
+6. Quiz 4
+7. Type up Journal 4
+
+---
 # Week 2
 
 ## Summary of Work
@@ -18,15 +65,15 @@
 
     I created a notebook in OneNote for the class and started typing notes there. This helped me while drafting the "about" page, as I was able to go back to things we talked about in class. 
 
-* Did Readings
+3. Did Readings
 
     I did the readings. They were lengthier than the first week, but very helpful. I am yet to post in the discussion board though. 
 
-* Did Quiz 2 
+4. Did Quiz 2 
 
     Did quiz 2 and got a better sense of how the quizzes add up to each other. There were a few questions from last quiz, and some new ones. According to blackboard it only took me 6 minutes-- which is great since I did very well on the first try. Hoping I keep doing well in the quizzes!
 
-* Practiced Git
+5. Practiced Git
 
     Practiced Git on my command line a bit by applying a few things that we talked about in class. I also did so through github desktop. I think I'm more inclined to github desktop but will know for sure with time.
 
