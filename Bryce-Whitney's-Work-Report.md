@@ -1,3 +1,26 @@
+# 09/22/2021 - Week 4
+
+## Summary of Work
+* Discussion 3 and Podcast
+* Quiz 3
+* [Schwartz](https://reneeschwarze.wordpress.com/2015/03/28/the-ethics-of-google-maps-and-google-earth/) Reading
+* Discussion 4
+
+### Overview of Tasks
+* *Discussion 3 and Podcast*: I created my podcast about my utility script `randomPassword.py` and added it to my "About" page. I then did part B of the discussion by reviewing the `dad_joke_emailer.py` script created by Luke. I was successfully able to get that running after a minor syntax edit to the code. 
+* *Quiz 3*: I attempted quiz 3 until I got a perfect score. I had to review reference links in markdown before this could happen. 
+* *[Schwartz](https://reneeschwarze.wordpress.com/2015/03/28/the-ethics-of-google-maps-and-google-earth/) Reading*: I completed the reading regarding the ethics of Google's (supposed) Monopoly on the map industry. 
+* *Discussion 4*: I completed discussion 4 by noting my views and definitions before and after completing the Google Earth activity with Paris in class on 09/20/2021.  
+
+### Next Steps
+* Quiz 4
+* Sandbox 2
+* [Esri ASCII Raster format](https://desktop.arcgis.com/en/arcmap/10.3/manage-data/raster-and-images/esri-ascii-raster-format.htm) Reading
+
+### Question of the Week
+**What is Spatial Data?:** I believe spatial data is anything that refers to a point or area within a coordinate system. This is most commonly thought of as a map where longitude and latitude represent the coordinates. In sports, spatial data could describe where on the field different events happen, such as data that describes where on a football field every interception was thrown throughout the season. The only constraint I would put is that the coordinates can't be more than three dimensions. This is because humans can't comprehend more than three spatial dimensions, so for all practical purposes, this "spatial data" would likely be useless.  
+
+
 # 09/15/2021 - Week 3
 
 ### Summary of Work
@@ -18,7 +41,7 @@
 * Consider Topics for the Project
 
 ### Question of the Week:
-**What is Utility:** I believe utility refers to something that is useful or beneficial to one's life. Something that provides utility will make one's life easier, oftentimes helping them to accomplish tasks in a more efficient, less effort-intensive, manner. An example of this could be college notebooks. These provide students a place where they can write notes, and don't have to worry about keeping track of all the different pages and organizing them. This is already done for them, allowing students to focus more on the subject, and less on making sure they don't lose some of their notes. 
+**What is Utility?:** I believe utility refers to something that is useful or beneficial to one's life. Something that provides utility will make one's life easier, oftentimes helping them to accomplish tasks in a more efficient, less effort-intensive, manner. An example of this could be college notebooks. These provide students a place where they can write notes, and don't have to worry about keeping track of all the different pages and organizing them. This is already done for them, allowing students to focus more on the subject, and less on making sure they don't lose some of their notes. 
 
 
 # 09/08/2021 - Weeks 1 & 2
