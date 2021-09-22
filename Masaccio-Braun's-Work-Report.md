@@ -1,3 +1,17 @@
+# 2021-09-20 | Week 3
+
+### Activity Log
+
+* 
+* Discussion 4 (~1 hr)
+* Quiz 3 (~20 min)
+
+### Activity Summaries
+
+1. 
+
+    C
+
 # 2021-09-13 | Week 2
 
 ### Activity Log
