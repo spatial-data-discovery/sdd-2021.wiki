@@ -2,15 +2,23 @@
 
 ### Activity Log
 
-* 
+* Schwartz reading (~25 min)
 * Discussion 4 (~1 hr)
 * Quiz 3 (~20 min)
 
 ### Activity Summaries
 
-1. 
+1. Schwartz
 
-    C
+    Read text.
+
+2. Discussion 4
+
+    Answered questions and spoke in class.
+
+3. Quiz 3
+
+    Answered questions.
 
 # 2021-09-13 | Week 2
 
