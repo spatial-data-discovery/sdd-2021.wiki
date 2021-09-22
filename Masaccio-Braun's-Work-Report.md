@@ -3,6 +3,7 @@
 ### Activity Log
 
 * Schwartz reading (~10 min)
+* Sandbox 2 (~)
 * Discussion 4 (~1 hr)
 * Quiz 3 (~20 min)
 
@@ -12,11 +13,15 @@
 
     Read text.
 
-2. Discussion 4
+2. Sandbox 2
 
     Answered questions and spoke in class.
 
-3. Quiz 3
+3. Discussion 4
+
+    Answered questions and spoke in class.
+
+4. Quiz 3
 
     Answered questions.
 
