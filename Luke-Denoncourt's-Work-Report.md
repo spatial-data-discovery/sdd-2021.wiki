@@ -64,3 +64,22 @@ What is utility?
 
 Utility means serving some sort of use or function. 
 
+*** 
+
+### Date: 9/22/2021
+
+**Summary:**
+
++ I replaced the resnet50 script with a dad joke emailer for the utility script assignment to keep it simple and better display the emailing code. I also am working on sandbox2 and am focusing on how to plot the coordinates on what map and then I will look into doing that for all images.
+
+**In the future:**
+
++ Think about the question I want to ask for my project or what data I want to work with still
+
+**Question of the week:** 
+
+What is spatial data?
+
+Spatial data is any data plotted on a graph or has a location attribute that contributes some sort of information. 
+
+
