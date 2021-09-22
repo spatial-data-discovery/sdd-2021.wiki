@@ -1,9 +1,12 @@
 ## Upcoming:
 * Quiz 4
-* Disc 4
+* Sandbox Challenge 2
 * QOTW
 
 ## History:
+
+### Sept 21st 2021:
+* Disc 4
 
 ### Sept 19th, 2021:
 * Completed Disc 3, by reviewing another person's utility script
