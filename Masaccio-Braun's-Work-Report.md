@@ -2,7 +2,7 @@
 
 ### Activity Log
 
-* Schwartz reading (~25 min)
+* Schwartz reading (~10 min)
 * Discussion 4 (~1 hr)
 * Quiz 3 (~20 min)
 
