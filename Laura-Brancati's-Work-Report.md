@@ -1,3 +1,20 @@
+# Sept. 24th, 2021
+
+### Weekly activity log
+* sandbox challenge 2 (~1 hour)
+* Schwarze reading (~10 min)
+* posted discussion 4 (~10 min)
+* quiz 4 (~20 min)
+
+### Activity summary
+The sandbox challenge makes us think about spatial data and the ethics behind it. We are attempting to give the user locational information about the image that they input into the algorithm. 
+
+### Up next
+1. Reading ASCII 
+2. Discussion 5
+3. Quiz 5
+
+----------------
 # Sept. 17th, 2021
 
 ### Weekly activity log
