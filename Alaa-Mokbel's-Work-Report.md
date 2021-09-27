@@ -1,3 +1,51 @@
+# Week 4
+
+## Summary of Work
+
+* Went to class
+* Started Discussion 4
+* In-Class Activity - Paris Transportation 
+* Reading
+* re-did quiz 3
+* Attempted sandbox challenge 2
+
+## Overview of Tasks
+1. Went to class 
+
+    Attended class in person Monday and Wednesday.
+
+2. Started Discussion 4
+
+    I started discussion 4, found repositories and different articles. I typed up responses for 1,2, and 3. However, wasn't able to find a good article to use for the 4th question. Will get it done and post it this week.
+
+3. In-Class Activity - Paris Transportation 
+
+    Worked on the class activity with a partner. I was responsible for finding land transportation in Paris (railroads, train stations, and metros), as well as water-routes for transportation such as boats.
+
+4. Reading
+
+    Did the class reading by Schwarze. 
+
+5. Re-did quiz 3
+
+    re-did quiz 3 to get a 100% score.
+
+6. Attempted sandbox challenge 2
+
+    Tried to do sandbox challenge 2 but wasn't able to. Will try to work more on it this week if possible.
+
+## Up Next 
+
+1. Finish up DISCUSSION 4 + post
+2. Do quiz 4
+3. Do quiz 5
+3. Sandbox 3
+4. Sandbox 4
+5. Type up journal 5
+6. sandbox challenge 2 if possible.
+
+---
+
 # Week 3
 
 ## Summary of Work
