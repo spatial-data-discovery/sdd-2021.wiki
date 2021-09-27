@@ -1,3 +1,30 @@
+### 09/26/2021
+
+### Summary
+This past week was another crazy one. I need to take some time off otherwise I'm quickly approaching burnout. I did go on a bike ride this weekend so that was nice. This past week we had a discussion about what spatial data actually is and it was very interesting to run a quick spatial research analysis on Paris' important points. I liked that activity alot!!
+
+* Discussion Post 4
+  * (~ 50 mins)
+* Readings for class
+  * (~ 60 mins)
+* Starting work on Sandbox 2 activity
+  * (~ 55 mins)
+* Journal entry 
+  * (~ 45 mins)
+
+### Up Next
+* Quiz 4
+* Finishing Sandbox 2 activity
+* Readings for Class
+* Start work on Sandbox 3
+* Quiz 5 this week 
+* Disc 5 due this week
+
+### Question of the week: What is spatial data?
+
+Spatial Data is any type of data that references geographical features. For example, a pair of coordinates that point to a specific location on earth. 
+
+
 ### 09/19/2021
 
 ### Summary 
