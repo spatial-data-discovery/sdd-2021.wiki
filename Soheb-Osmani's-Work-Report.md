@@ -24,6 +24,8 @@ This past week was another crazy one. I need to take some time off otherwise I'm
 
 Spatial Data is any type of data that references geographical features. For example, a pair of coordinates that point to a specific location on earth. 
 
+***
+
 
 ### 09/19/2021
 
