@@ -1,3 +1,25 @@
+# Week 4 (Sept. 20) 
+
+**Summary:**
+*Introduction/considerations to real-world spatial data and formats*
+
+**What I did this week:**
+
+1. Did the Google Earth activity to find spatial information on Paris
+2. Discussion 4 
+3. Quiz 3 and 4
+4. Started sandbox 2
+
+**What I will do next week** 
+1. Quiz, journal, and discussion #5
+2. Finish sandbox 2
+3. Sandbox 3
+4. Explore ASCII
+
+**Question: What is spatial data**
+
+Spatial data is any data that contains information about where something is located in space. This can be geographical or where something is in relationship to something else. Spatial data takes many forms but the one that we explored this week is longitude and latitude as a method of associating a piece of data with a location. 
+
 # Week 3 (Sept. 13) 
 
 **Summary:**
