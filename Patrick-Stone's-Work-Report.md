@@ -1,3 +1,20 @@
+# **September 26th 2021**
+* Spent more time trying to figure out how GitHub works. Went to Office hours and asked about it.
+* Figure out publishing "About" Page
+* Utility Script - need to post it
+* Quiz 3
+* Quiz 4
+* Sandbox 1 - need to post it
+
+**Explanation of Activities**
+I started by making a very simple utility script to calculate the digits of pi to whatever decimal place the user wanted. This is useful because in many assignments or worksheets users are asked to assume pi is equal to a specific number of decimal places. Though the code is only a few lines if differing problems/classes approximate pi differently then the code could come in quite handy. I then took quiz 3 and 4. Afterward, I completed sandbox one but I want to check with the professor before uploading to make sure I don't mess something up. 
+
+**Upcoming tasks**
+
+* Discussion 3 - need to make the explanation audio and post by wednesday
+* Discussion 4 part b
+* Sandbox 2
+
 # **September 19th 2021**
 * Spent more time trying to figure out how GitHub works. Planning to go to office hours and ask about it.
 * Made the about page. Have yet to publish the page.
