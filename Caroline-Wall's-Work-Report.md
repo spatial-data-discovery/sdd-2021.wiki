@@ -1,3 +1,23 @@
+### 9/27/21 - Week 4
+
+#### Summary
+* Discussion 4 post (~45 mins)
+* Raster data reading (~10 mins)
+* Sandbox 2 (~1.5 hrs)
+* Quiz 4
+
+#### Overview
+My main tasks for this week were contributing to Discussion 4 and completing Sandbox 2. Class last week left me considering the positives and negatives of having so much spatial data openly available, so I had a lot of thoughts to work through, as I had not previously considered just how much can be learned about the layout of cities and locations of important sites and both the dangers and benefits of that information. Sandbox presented a challenge, as I have not worked with EXIF tags before but I was able to find sources that helped me work through the process. I had also never created a GeoJSON file before, so creating that presented a challenge, and I am still working through some of those issues. I do some experience plotting points on maps in Python, so that aspect of the assignment was the easiest for me.
+
+#### Question of the Week: What is spatial data?
+Spatial data is any data that pertains to a specific space or location. It presents information about where certain locations exist on a map or in terms of longitude and latitude and combines this with other attributes in order to better understand what makes up these different locations. Spatial data allows us to place data in accordance with the geography of the earth.
+
+#### Up Next
+* Koops & Galic reading
+* Sandbox 3
+* Discussion 5
+* Quiz 5
+
 ### 9/18/21 - Week 3
 
 #### Summary
