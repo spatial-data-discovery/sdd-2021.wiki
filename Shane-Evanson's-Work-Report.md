@@ -1,9 +1,14 @@
 ## Upcoming:
-* Quiz 4
-* Sandbox Challenge 2
-* QOTW
+* Quiz 5
+* Sandbox Challenge 4
+* QOTW?
 
 ## History:
+### Sept 27th, 2021:
+* Celebrated the Feast Day of Saint Vincent de Paul
+* Quiz 4 completed
+* Sandbox 2 completed
+* Sandbox 3 completed
 
 ### Sept 21st 2021:
 * Disc 4
