@@ -2,6 +2,7 @@
 * Quiz 5
 * Sandbox Challenge 4
 * QOTW?
+* Disc 5
 
 ## History:
 ### Sept 27th, 2021:
