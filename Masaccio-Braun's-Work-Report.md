@@ -1,9 +1,41 @@
+# 2021-09-27 | Week 4
+
+### Activity Log
+
+* Koops & Galič reading (~25 min)
+* Sandbox 3 (~30 min)
+* Sandbox 4 (~30 min)
+* Discussion 5 (~1 hr)
+* Quiz 4 (~20 min)
+
+### Activity Summaries
+
+1. Koops & Galič
+
+    Read text and highlighted important information.
+
+2. Sandbox 3
+
+    ;
+
+3. Sandbox 4
+
+    ;
+
+4. Discussion 5
+
+    Answered questions and spoke in class.
+
+5. Quiz 4
+
+    Answered questions.
+
 # 2021-09-20 | Week 3
 
 ### Activity Log
 
 * Schwartz reading (~10 min)
-* Sandbox 2 (~)
+* Sandbox 2 (~30)
 * Discussion 4 (~1 hr)
 * Quiz 3 (~20 min)
 
@@ -15,7 +47,7 @@
 
 2. Sandbox 2
 
-    Answered questions and spoke in class.
+   Wrote sb2-mbraun.py script.
 
 3. Discussion 4
 
