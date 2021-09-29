@@ -1,3 +1,29 @@
+# 9/29/2021 - Week 5
+
+## Summary of Work
+* Sandbox 2
+* Quiz 4
+* [ASCII Raster Format](https://desktop.arcgis.com/en/arcmap/10.3/manage-data/raster-and-images/esri-ascii-raster-format.htm) Reading
+* Sandbox 3
+* [ Koops & Galič](https://www.researchgate.net/publication/316154269_Conceptualising_Space_and_Place_Lessons_from_Geography_for_the_Debate_on_Privacy_in_Public) Reading
+
+## Overview of Tasks
+* *Sandbox 2*: Completed sandbox 2 by creating `sandbox/sb2-bswhitneyWM.py`, which takes in JPEG images, extracts their Exif tags to create a GeoJSON containing the location where each image was taken, and then marks those locations on a map.  
+* *Quiz 4*: Atmmpted Quiz 4 until I got a perfect score.
+* *[ASCII Raster Format](https://desktop.arcgis.com/en/arcmap/10.3/manage-data/raster-and-images/esri-ascii-raster-format.htm) Reading*: Read about the ASCII Raster data format, focusing on the specific formatting requirements so I could create my own for Sandbox 3
+* *Sandbox 3*: Pushed `data/bswhitneyWM.txt` as my custom ASCII Raster file, which contains 6 rows and 12 columns spanning the entire earth. 
+* *[ Koops & Galič](https://www.researchgate.net/publication/316154269_Conceptualising_Space_and_Place_Lessons_from_Geography_for_the_Debate_on_Privacy_in_Public) Reading*: Completed the reading which discussed the difference between spaces and places, along with some of the different philosophical approaches people have taken in the past. 
+
+## Next Steps
+* Discussion 5
+* [Herring et al.](https://trajectorymagazine.com/next-generation-geoint-systems-influences-and-needs/) Reading
+* [QGIS Print Layout](https://docs.qgis.org/3.4/en/docs/user_manual/print_composer/overview_composer.html) Reading
+* Sandbox 4
+* Quiz 5
+
+## Question of the Week
+**What spaces/places?**: In simple terms, I believe places are just special, meaningful places. Places are spaces, but spaces are not places. The same way a square is a rectangle but a rectangle is not a square. Individual people will have a different set of "places", as individuals have different locations that are meaningful to them. For example, while the White House is likely a place for everyone in the United States over the age of 6, the same can not be said about my house. My house is meaningful to me, so it is a place, but for someone across the country who knows nothing about me, it is simply a space on earth. 
+
 # 09/22/2021 - Week 4
 
 ## Summary of Work
