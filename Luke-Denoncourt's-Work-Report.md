@@ -83,3 +83,41 @@ What is spatial data?
 Spatial data is any data plotted on a graph or has a location attribute that contributes some sort of information. 
 
 
+*** 
+
+### Date: 9/22/2021
+
+**Summary:**
+
++ I replaced the resnet50 script with a dad joke emailer for the utility script assignment to keep it simple and better display the emailing code. I also am working on sandbox2 and am focusing on how to plot the coordinates on what map and then I will look into doing that for all images.
+
+**In the future:**
+
++ Think about the question I want to ask for my project or what data I want to work with still
+
+**Question of the week:** 
+
+What is spatial data?
+
+Spatial data is any data plotted on a graph or has a location attribute that contributes some sort of information. 
+
+
+*** 
+
+### Date: 9/29/2021
+
+**Summary:**
+
++ I downloaded QGIS 3.16 on both my laptops.
+
+**In the future:**
+
++ Think about the question I want to ask for my project or what data I want to work with still
+
+**Question of the week:** 
+
+What is space/place?
+
+I think a place is something of significance or recognition. If it is named, it is a place. Space is what is enclosed within a place and surrounds a place, so everything that is not the idea of the place. 
+
+
