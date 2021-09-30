@@ -1,4 +1,37 @@
-# 2021-09-13
+# 2021-09-26 Week 4
+
+### Summary
+
+* Utility Script
+* Podcast
+
+### Overview and Reflection 
+
+
+### Up Next
+
+
+
+
+# 2021-09-20 Week 3
+
+### Summary
+
+* Discussion 4 
+* Paris data - class activity
+
+### Overview and Reflection
+
+I was only able to attend one class this week. The in-class activity on Monday was very interesting and allowed me to think more in depth about the current state of data availability. 
+
+# Up Next 
+
+* Quiz 4
+* Quiz 5
+* Sandbox 2
+- - -
+
+# 2021-09-13 Week 2
 
 ### Summary
 
@@ -11,9 +44,9 @@
 
 I feel like I've gotten more familiar with using Git and the general workflow. I've completed sandbox 1 without having to go on the webpage and manually editing through the website, and it was a good learning experience. I'm looking forward to becoming more familiar with it in the future as we spend more time with it in class. 
 
-# Up Next 
+- - -
 
-# 2021-09-06 
+# 2021-09-06 Week 1
 
 ### Summary
 
@@ -31,8 +64,9 @@ The reading on sustainable authorship was very interesting. I've always hated us
 * Discussion 3
 * About the Coder
 
+- - -
 
-# 2021-09-01 
+# 2021-09-01 First day of Classes
 
 ### Summary
 
