@@ -11,7 +11,7 @@
 ### Up Next
 
 
-
+- - - 
 
 # 2021-09-20 Week 3
 
@@ -24,7 +24,7 @@
 
 I was only able to attend one class this week. The in-class activity on Monday was very interesting and allowed me to think more in depth about the current state of data availability. 
 
-# Up Next 
+### Up Next 
 
 * Quiz 4
 * Quiz 5
