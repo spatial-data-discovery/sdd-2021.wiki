@@ -3,7 +3,7 @@
 ### Activity Log
 
 * Koops & Galič reading (~25 min)
-* Sandbox 3 (~30 min)
+* Sandbox 3 (~10 min)
 * Sandbox 4 (~30 min)
 * Discussion 5 (~1 hr)
 * Quiz 4 (~20 min)
@@ -16,7 +16,7 @@
 
 2. Sandbox 3
 
-    ;
+    Created sb3-Mersacci.asc file.
 
 3. Sandbox 4
 
@@ -47,7 +47,7 @@
 
 2. Sandbox 2
 
-   Wrote sb2-mbraun.py script.
+   Wrote sb2-Mersacci.py script.
 
 3. Discussion 4
 
@@ -109,7 +109,7 @@
 
 3. Sandbox 1
 
-    Wrote python script in atom (defined a function)
+    Wrote sb1-Mersacci.py script.
 
 4. Discussion 2
 
