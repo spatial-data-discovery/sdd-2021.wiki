@@ -1,3 +1,21 @@
+# Oct. 1st, 2021
+
+### Weekly activity log
+* ASCII reading (~10 min)
+* sandbox challenge 3 (~10 min)
+* a day in the life model in class; Discussion 5 (~15 min)
+* quiz 5 (~25 min)
+* download QGIS (~10 min)
+
+### Activity summary
+The ASCII raster is a format I had never worked with before. It is really powerful for showing data spatially wherever you want. Although its downside is that you have to have a tool to read and process the file to be able to display the data. 
+
+### Up next
+1. Discussion 6
+2. Using QGIS and QGIS reading
+3. Quiz 6
+
+----------------
 # Sept. 24th, 2021
 
 ### Weekly activity log
