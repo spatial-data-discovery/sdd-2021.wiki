@@ -1,3 +1,21 @@
+### 10/4/21 - Week 5
+
+#### Summary
+* Koops & Galic reading (1 hr)
+* Sandbox 3 (~5 mins)
+* Quiz 5 (~45 mins)
+
+#### Overview
+This week I spent most of my time on Quiz 5 and the Koops & Galic reading. This week's quiz was more involved and longer than previous ones, so it spent me quite a bit more time to reach a 100, as I had to write some specific code for a few of the questions. Additionally, the reading was longer and denser than usual, so it was fairly time consuming to read through and take notes on that, although I felt that I had a better understanding of space vs. place after reading it and was well prepared for the in-class discussion. Lastly, I began working on Sandbox 4, but I am continuing to work out the kinks with that and to satisfy all the different tests for the raster data.
+
+#### Question of the Week: What are spaces/places?
+Spaces are the containers which everything else is within, whereas places are spaces with some sort of special meaning. It seems as though space is the larger area around us, while place is a location that is known to us or has at least been given some sort of significance. 
+
+#### Up Next
+* Sandbox 4
+* Discussion 6
+* Quiz 6
+
 ### 9/27/21 - Week 4
 
 #### Summary
