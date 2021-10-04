@@ -1,3 +1,19 @@
+# **October 3rd 2021**
+* Added script to "About" Page
+* Utility Script posted it
+* Sandbox 3 - need to post it
+* Discussion 3 
+* Discussion 4b
+
+**Explanation of Activities**
+I started by making a podcast for my very simple utility script to calculate the digits of pi. Afterward, I posted discussion 4b. I created the raster for sandbox 3 but I still need to post it. I ended the week by adding my code to my about me page.
+
+**Upcoming tasks**
+* Discussion 5
+* Quiz 5
+* Sandbox 2
+
+
 # **September 26th 2021**
 * Spent more time trying to figure out how GitHub works. Went to Office hours and asked about it.
 * Figure out publishing "About" Page
