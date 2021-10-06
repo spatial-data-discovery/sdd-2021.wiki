@@ -1,10 +1,12 @@
 ## Upcoming:
 * Quiz 5
 * Sandbox Challenge 4
-* QOTW?
-* Disc 5
 
 ## History:
+### Oct 6th, 2021:
+* Disc 5 (was completed previously, in-class, as a group)
+* Disc 6
+
 ### Sept 27th, 2021:
 * Celebrated the Feast Day of Saint Vincent de Paul
 * Quiz 4 completed
