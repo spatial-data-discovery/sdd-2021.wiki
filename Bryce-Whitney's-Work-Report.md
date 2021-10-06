@@ -1,4 +1,26 @@
-# 9/29/2021 - Week 5
+# 10/06/2021 - Week 6
+
+## Summary of Work
+- Quiz 5
+- Discussion 5
+- Discussion 6
+- [Intro to GIS](https://cga-wm.github.io/course/intro/chapter-1-intro.html) Reading
+
+## Overview of Tasks
+- *Quiz 5*: Completed Quiz 5 for a perfect score
+- *Discussion 5*: Created a flowchart for the typical day of a William & Mary student with Caroline Wall and posted it to the discussion board
+- *Discussion 6*: Visualized my ASCII raster data file in QGIS after scaling it down so it didn't cover the entire map
+- *[Intro to GIS](https://cga-wm.github.io/course/intro/chapter-1-intro.html) Reading*: Completed the Intro to GIS reading, with emphasis on the QGIS and Python sections
+
+## Next Steps
+- Complete Sandbox 4
+- Quiz 6
+- Sparse Data Challenge
+
+## Question of the Week
+**How does it look?**: In reference to my ASCII raster file, I scaled it down so it covers the entire southwest quadrant of the map, instead of the entire thing. It is a gradient from the top-left cell to the bottom-right, with increasing values. This leads to darker colors in the top-left, which gradually move to lighter colors as you move to the bottom-right.
+
+# 09/29/2021 - Week 5
 
 ## Summary of Work
 * Sandbox 2
