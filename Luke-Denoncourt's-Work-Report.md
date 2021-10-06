@@ -120,4 +120,20 @@ What is space/place?
 
 I think a place is something of significance or recognition. If it is named, it is a place. Space is what is enclosed within a place and surrounds a place, so everything that is not the idea of the place. 
 
+***
+
+### Date: 10/6/2021
+
+**Summary:**
+
++ Worked on installing QGIS on both my laptops. They can be accessed from the desktop. Both also have a shapefile with world boundaries.
+
+**In the future:**
+
++ Continue thinking about project. Perhaps visualizing changing in political districts after census data is released and visualizing how often those stay the same political party afterwards. Basically visualizing gerrymandering.
+
+**Question of the week:** 
+
+How does it look?
+
 
