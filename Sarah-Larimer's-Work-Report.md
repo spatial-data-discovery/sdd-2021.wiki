@@ -1,3 +1,23 @@
+# Week 5 (Sept. 27) 
+
+**Summary:**
+*ASCII raster data*
+
+**What I did this week:**
+
+1. Discussion 5, modeling a day in the life of a typical college student
+2. ASCII raster demo 
+3. Quiz 5
+4. Discussion 5
+
+**What I will do next week** 
+1. Download QGIS
+2. Explore visualizations in QGIS
+3. Quiz and discussion 6
+
+**Question: Space vs. Place**
+Space to me is a large area that contains places. Space is the area in between those places. It is also relative and depending on the scale that you are looking at. For example, looking in my house places might be my room or the kitchen where space is the hallway in between. But looking at a country, places might be large cities whereas space is the area in between those. 
+
 # Week 4 (Sept. 20) 
 
 **Summary:**
