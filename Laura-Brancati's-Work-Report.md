@@ -1,3 +1,17 @@
+# Oct. 8th, 2021
+
+### Weekly activity log
+* Intro to GIS reading (~15 min)
+* Discussion 6 (~45 min)
+* quiz 6 (~30 min)
+
+### Activity summary
+Working with QGis to visualize the ASCII raster file involved a big learning curve. The interface was outdated and clunky, although it can definitely be very powerful and has lots of tools. I hope we can use it in class for further spatial data explorations and more relevant material. 
+
+### Up next
+1. No class on Wednesday
+
+----------------
 # Oct. 1st, 2021
 
 ### Weekly activity log
