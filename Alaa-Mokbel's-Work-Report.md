@@ -1,3 +1,89 @@
+# Week 6
+
+## Summary of Work
+
+* Went to class
+* resized image
+* Posted Discussion 4 
+* Posted Discussion 5
+* QGIS
+* ASCI file
+
+## Overview of Tasks
+
+1. Went to class 
+
+    Attended class in person Monday and Wednesday.
+
+2. Re-sized image
+
+    Finally resized image in the "About" page by using {width=256 height=342}.
+
+3. Posted Discussion 4 
+
+    This one was already typed up but was posted Monday morning. 
+
+4. Posted Discussion 5
+
+    Posted the model from last week's group exercise. 
+
+5. QGIS
+
+    QGIS was easy to download-- although I accidentally downloaded like two versions. I downloaded the stand alone then the one mentioned in the class repository. 
+
+It was easy to follow up how to use QGIS in class, take notes, then work on my ASCI file on my own inserting it into the map. However I would have been completely lost without the in-class demonstration. 
+
+6. ASCI file
+
+    Creating my ASCI file, I tried to make it a little fun by attempting to spell out "HI". It did not come out bad! Even though I generated random numbers, I did put some thought into how far in the map it should show up. I think it showed up in a good spot. 
+When I demonstrated on the QGIS map, at first the Hi did not print very well because of the colors gradient (it was basically printed in white text, which was hard to see. However, once I changed the gradient from "white to black" to "black to white" it showed up and was easy to see! 
+
+
+## Up Next 
+
+1. Do quiz 5 and 6 over the weekend. 
+2. Do the Sparse Data Challenge.
+3. Work on discussion 7
+4. Work on Quiz 7 and journal 7
+
+---
+
+# Week 5
+
+## Summary of Work
+
+* Went to class
+* Reading
+* Created ASCII file
+* In-class group activity
+
+## Overview of Tasks
+
+1. Went to class 
+
+    Attended class in person Monday and Wednesday.
+
+2. Reading
+
+    Did the "Esri ASCII Raster format" and the Koops & Galič reading. 
+
+3. Created ASCII file 
+
+    Worked on the class activity with a partner. I was responsible for finding land transportation in Paris (railroads, train stations, and metros), as well as water-routes for transportation such as boats.
+
+4. In-class group activity
+
+    Worked in a group on the **'A day in the life'** activity. It was a little tricky to know where to start but we ended up creating a model based on independent probabilities with data collected through survey.
+
+
+## Up Next 
+
+1. Post Discussion 5
+2. Do quiz 5 
+3. Download QGIS
+
+---
+
 # Week 4
 
 ## Summary of Work
@@ -10,6 +96,7 @@
 * Attempted sandbox challenge 2
 
 ## Overview of Tasks
+
 1. Went to class 
 
     Attended class in person Monday and Wednesday.
