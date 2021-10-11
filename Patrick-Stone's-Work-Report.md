@@ -1,3 +1,15 @@
+# **October 10th 2021**
+*Learned more about GIS and how to use it
+*Discussion on using GIS
+*Posted Raster data
+
+**Explanation of Activities**
+I started by making learning about GIS. I then posted my raster data file on GitHub. I participated in the class discussion on GIS on Wednesday.
+
+**Upcoming tasks**
+* Discussion 5
+* Quiz 5
+
 # **October 3rd 2021**
 * Added script to "About" Page
 * Utility Script posted it
