@@ -1,3 +1,21 @@
+### 10/11/21 - Week 6
+
+#### Summary
+* Sandbox 4 (~1 hr)
+* Discussion 6 (~30 mins)
+* Quiz 6 (~45 mins)
+
+#### Overview
+This week I continued my work on Sandbox 4, attempting to make it more accurate, but I still struggled with certain aspects, specifically how to check whether or not all values are numeric. However, we were able to go over my first attempt in class, so I have things I can adjust and work on after that conversation. Other than Sandbox 4, I spent my time going through the usual assignments of the week: the discussion and the quiz, both of which felt a bit easier this week. I was able to play around with QGIS and produce a visualization without too many challenges, and the quiz, though long, was fairly straight-forward, as I've gotten accustomed to many of the repeated questions.
+
+#### Question of the Week: How does it look?
+My ASCII raster data has some initial problems when I visualized it, as I had failed to calculate an appropriate cell size, so it was falling off the map. However, after I fixed that, the visualization looked as I expected it to, and I was able to manipulate the symbology, so it displayed discrete ranges for the values, although the values didn't actually hold any meaning. I also fixed the color of the map itself, so the raster data would stand out on top of it.
+
+#### Up Next
+* Sparse Data Challenge
+* Discussion 7
+* Quiz 7
+
 ### 10/4/21 - Week 5
 
 #### Summary
