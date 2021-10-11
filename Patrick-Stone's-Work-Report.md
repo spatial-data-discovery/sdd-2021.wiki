@@ -1,4 +1,5 @@
 # **October 10th 2021**
+
 *Learned more about GIS and how to use it
 *Discussion on using GIS
 *Posted Raster data
