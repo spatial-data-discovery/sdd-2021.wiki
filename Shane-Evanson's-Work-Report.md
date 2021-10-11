@@ -1,8 +1,13 @@
 ## Upcoming:
-* Quiz 5
-* Sandbox Challenge 4
+* Sparse Data Challenge
 
 ## History:
+### Oct 10th, 2021:
+* Sandbox Challenge 4 submitted as "sb4_shaneevanson"
+
+### Oct 8th, 2021:
+* Quiz 5
+
 ### Oct 6th, 2021:
 * Disc 5 (was completed previously, in-class, as a group)
 * Disc 6
