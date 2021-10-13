@@ -135,5 +135,21 @@ I think a place is something of significance or recognition. If it is named, it 
 **Question of the week:** 
 
 How does it look?
+Visualizing data requires a basic question upon graph generation: how does it look? Data visualization portrays data in a way that conveys information, and if they graph looks disorienting then it does not effectively convey what you are trying to describe. 
 
+***
 
+### Date: 10/13/2021
+
+**Summary:**
+
++ Worked on sparse data challenge. We started by looking up methods for gap filling while also visualizing the ascii files to see what data were missing. Then we found that all these methods were implemented in R so we figured we would create our own method of gap filling. After creating a google doc and github branch, Bryce took the time to write out the code and I did the discussion questions. All of which are now posted on the main branch.
+
+**In the future:**
+
++ Continue thinking about project. Perhaps visualizing changing in political districts after census data is released and visualizing how often those stay the same political party afterwards. Basically visualizing gerrymandering.
+
+**Question of the week:** 
+
+What's the process?
+The process of gapfilling I would not think is uncommon since there are always clouds somewhere on the Earth and satellite image data is predominating spatial datasets. 
