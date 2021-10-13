@@ -2,10 +2,10 @@
 * FALL BREAK
 
 ## History:
-*** Oct 13th, 2021:
+### Oct 13th, 2021:
 * Disc 7 (Sparse data challenge discussion) submitted
 
-*** Oct 12th, 2021:
+### Oct 12th, 2021:
 * Completed the Sparse Data Challenge together with Caroline Wall
 
 ### Oct 10th, 2021:
