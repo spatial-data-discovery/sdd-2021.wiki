@@ -1,3 +1,27 @@
+# 10/14/2021 - Week 7
+
+## Summary of Work
+- Sandbox 4
+- [Sarafanov et al. (2020)](https://www.mdpi.com/2072-4292/12/23/3865) Reading 
+- Discussion 7
+- Sparse Data Challenge
+
+## Overview of Tasks
+- *Sandbox 4*: Completed Sandbox 4 which involved creating a script to output whether ASCII raster data files were valid or not. I relied on lots of try/except blocks in my code. 
+- *[Sarafanov et al. (2020)](https://www.mdpi.com/2072-4292/12/23/3865) Reading*: Completed this reading to learn more about some gap-filling techniques. It served as a starting point and inspiration for how we would go about completing the Sparse Data Challenge.  
+- *Discussion 7*: Participated in Disc 7 by describing our process and solution to the Sparse Data Challenge. 
+- *Sparse Data Challenge*: Worked with Luke Denoncourt to tackle the Sparse Data Challenge. This involved reading in three color bands of ASCII raster files, filling in the missing data with a nearest-neighbor approach, and outputting the resulting ASCII raster files and image they create. 
+
+## Next Steps
+- Quiz 6
+- Quiz 7
+- [de La Beaujardiere (2019)](https://eos.org/features/a-geodata-fabric-for-the-21st-century) Reading
+- Discussion 8
+
+## Question of the Week
+**What's the process**: For the sparse data challenge, we wanted to have a plan of attack before jumping into the coding. We started by researching different gap-filling techniques and evaluating two things: 1) How effective a method it seemed to be, and 2) How easy it would be to implement in python. Unfortunately, a lot of the methods we looked at were based in R, making it tough to use them in python out of the box. For time reasons, we ultimately decided on a nearest-neighbor approach. Then we wrote some basic pseudocode to lay out what we wanted the code to accomplish, and in what order. This allowed us to be much more efficient when implementing our code because we clearly defined what tasks we wanted functions to complete, and what tasks they didn't need to worry about. 
+
+
 # 10/06/2021 - Week 6
 
 ## Summary of Work
