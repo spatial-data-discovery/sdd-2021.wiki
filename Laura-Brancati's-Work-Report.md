@@ -1,3 +1,17 @@
+# Oct. 15th, 2021
+
+### Weekly activity log
+* Sparse Data Challenge (~1.5 hours)
+* Quiz 7 (~35 min)
+
+### Activity summary
+At first I thought my partner and I, Mersaccio, would not be able to complete the challenge since it seemed very complex and beyong anything I had worked on before. We talked it out and step-by-step were able to figure out how to turn the ASCII file into an array and run KNN to fill in the gaps of the file. We did not finish it since it was midterm week but im confident we could have, given more time to do it. 
+
+### Up next
+1. Reading
+2. Discussion 8
+
+----------------
 # Oct. 8th, 2021
 
 ### Weekly activity log
