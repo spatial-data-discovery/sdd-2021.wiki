@@ -153,3 +153,21 @@ Visualizing data requires a basic question upon graph generation: how does it lo
 
 What's the process?
 The process of gapfilling I would not think is uncommon since there are always clouds somewhere on the Earth and satellite image data is predominating spatial datasets. 
+
+*** 
+
+### Date: 10/20/2021
+
+**Summary:**
+
++ Made a notebook file for analyzing sparse data challenge files to answer the quiz questions.
+
+**In the future:**
+
++ Continue thinking about project. Perhaps visualizing changing in political districts after census data is released and visualizing how often those stay the same political party afterwards. Basically visualizing gerrymandering. Need to find those data.
+
+**Question of the week:** 
+
+What is the challenge?
+
+Data Science faces numerous problems with the introduction of Big Data. Specifically, we are concerned with volume, variety, velocity, variability, and veracity. We need to change how we store our data, how we access it, and how we analyze it. While computing speed and storage space has increased over time, numerous data science fields are generating orders of magnitude more data and are grappling with unstructured data, which can't easily be analyzed or stored. 
