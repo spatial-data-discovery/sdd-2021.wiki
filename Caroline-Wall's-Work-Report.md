@@ -1,3 +1,21 @@
+### 10/20/21 - Week 7
+
+#### Summary
+* Sparse Data Challenge (~4 hrs)
+* Discussion 7 (~30 mins)
+* Quiz 7 (~45 mins)
+* de La Beaujardiere Reading (~30 mins)
+
+#### Overview
+This week was mostly spent working on the Sparse Data Challenge, which I worked on with Shane. We approached the challenge by working together in the library for several hours. This allowed us to conceptualize our method together and then work through any coding errors together in real time. We were able to produce an image and find the actual location of the image by using a reverse image search. This really made the whole thing come together and gave me a sense of accomplishment, as we were ultimately able to solve the problem. I also felt like it showed the benefits of working together, as we were each able to contribute different things and to come up with solutions for any coding errors.
+
+#### Question of the Week: What's the process?
+For the Sparse Data Challenge, our process was to go through our different ideas for tackling the problem and write down key aspects and draw out diagrams to help us conceptualize those ideas. We were then able to determine which one we thought would be the most successful. By doing this, we finally settled on an idea after realizing that our initial concept was not going to be the most effective. We then wrote out the code for our first task, and as we tested and refined that, we realized that we could generalize it and repeat aspects of it, so we worked on doing that to make it more efficient. We continued this until we had working code that filled all the gaps and then moved on to creating the image. It might not have been the quickest approach, but we were able to refine our technique and adjust for errors as we went through each step.
+
+#### Up Next
+* Discussion 8
+* Quiz 8
+
 ### 10/11/21 - Week 6
 
 #### Summary
