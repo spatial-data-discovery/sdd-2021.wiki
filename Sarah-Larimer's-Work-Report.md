@@ -1,3 +1,39 @@
+# Week 7 (Oct 11) 
+
+**Summary:**
+*Sparce Data Challenge*
+
+**What I did this week:**
+
+1. Sparce Data Challenge
+3. Discussion 7
+2. I was sick this week with a bad cold so I was unable to go to class
+
+**What I will do next week** 
+1. Quiz 6, I was unable to do it this week :(
+2. Quiz 7 
+
+**Question: What's the process?**
+For the sparce data challenge I first went the route that many did where I wanted to do some sort of nearest neighbors approach. But then I switched gears and instead of looking for the empty cells first and then finding their nearest neighbor, I found the cells with data that were next to empty cells and then populated the empty cells with the neighbor. I did this because I was having a hard time getting a nearest neighbors implementation to work. I realized that it would be slightly flawed in the sense that if there were a long stretch of empty cells then all of them would have the value of the leftmost cell, even when they were closer to the rightmost cell. But I think this would have also been a problem with a traditional nearest neighbors approach since filling in empty cells mean those become the nearest neighbor. I wasn unable to get my code fully functional but I think I had a pretty good outline of what I wanted to do . 
+
+# Week 6 (Oct 4) 
+
+**Summary:**
+*QGIS and ASCII data*
+
+**What I did this week:**
+
+1. Downloaded GQIS
+2. Figured out how to display ACSII data in QGIS
+3. Did discussion 6
+
+**What I will do next week** 
+1. Quiz 6
+2. Sparce Data Challenge 
+
+**Question: How does it look?**
+When visualizing my ASCII raster data, because we were using a layer map of the whole world I didn't want my cell size to be too big because I wanted it to at least sort of resemble real data, and if the cell size were too big it wouldn't seem like actual data because what would I be visualizing that has the large an area. I also played with the color of the base map and the colors of the cells to make a visualization where you could easily distinguish the map from the ascii data. 
+
 # Week 5 (Sept. 27) 
 
 **Summary:**
