@@ -1,3 +1,25 @@
+# 10/21/2021 - Week 8
+
+### Summary of Work
+- [de La Beaujardiere (2019)](https://eos.org/features/a-geodata-fabric-for-the-21st-century) Reading
+- Quiz 6
+- Quiz 7
+- Quiz 8
+
+### Overview of Tasks
+- *[de La Beaujardiere (2019)](https://eos.org/features/a-geodata-fabric-for-the-21st-century) Reading*: Completed the reading about The Four V's of Data Science
+- *Quiz 6*: Attempted Quiz 6 a bunch of times until I got a perfect score, as I would always miss one or two questions
+- *Quiz 7*: Completed Quiz 7 for a perfect score
+- *Quiz 8*: Completed Quiz 8 for a perfect score
+
+### Next Steps
+- Discussion 9
+- Quiz 9
+- Brainstorm Final Project Ideas
+
+### Question of the Week
+**What's the Challenge?**: When writing algorithms in computer science, there is always a trade-off between how much memory is used and how fast the algorithm runs. If you want something to run fast, you usually need to use a lot of memory, and if you don't want to use a lot of memory, you usually need to sacrifice speed. This seems similar to the Five V's of data science. Let's take variability caused by surges in data arrival as an example. Cloud computing makes it so companies only have to pay for resources they use, and not for idle times. But there are sacrifices that need to be made to obtain this. For example, more data security concerns pop up when you are running it through other vendors' servers instead of your own. It doesn't seem possible to get the ideal for all five V's without making significant sacrifices elsewhere. 
+
 # 10/14/2021 - Week 7
 
 ## Summary of Work
