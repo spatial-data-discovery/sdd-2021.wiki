@@ -1,3 +1,18 @@
+# Oct. 22nd, 2021
+
+### Weekly activity log
+* Discussion 8 in class (~30 minutes)
+* Readings (~20 min)
+
+### Activity summary
+Our class discussion and topic this week was on geospatial fabric and the 5 V's of big data. My group focussed on the solution of the volume problem. We argued for the use of object storage rather than the hierarchical file storage that we are accustomed to. 
+
+### Up next
+1. Reading
+2. Discussion 9
+3. Quiz 8
+
+----------------
 # Oct. 15th, 2021
 
 ### Weekly activity log
