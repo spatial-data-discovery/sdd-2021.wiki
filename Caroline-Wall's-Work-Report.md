@@ -1,3 +1,19 @@
+### 10/25/21 - Week 8
+
+#### Summary
+* Quiz 8 (~30 mins)
+
+#### Overview
+Due to fall break, there was less to do this week, leaving simply our in-class discussion on the big data problem and Quiz 8. Therefore, I spent less time working outside of class but was able to go through Quiz 8 and apply what we discussed about the four v's of the big data problem to the questions added for this week.
+
+#### Question of the Week: What's the challenge?
+The current challenge in big data is made up of four or five v's, including volume, variety, velocity, variability, and veracity. Essentially, there is so much data and it is often stored in different formats and coming in at different speeds and different times. These elements make it hard to store and go through data in an efficient and unified manner, which can distract from the science or whatever work the data is contributing to.
+
+#### Up Next
+* Sandbox 5
+* Discussion 9
+* Quiz 9
+
 ### 10/20/21 - Week 7
 
 #### Summary
