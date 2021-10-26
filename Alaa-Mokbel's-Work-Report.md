@@ -1,3 +1,83 @@
+# Week 8
+
+## Summary of Work
+
+* Went to class
+* The four V's (Variety)
+* La Beaujardière reading
+* Discussion 8 in class
+
+## Overview of Tasks
+
+1. Went to class
+
+    Had no class Monday due to Fall break, but met up Wednesday
+
+2. The four V's (Variety)
+
+    Worked on the four V's challenge with a group, specifically **Variety**. Agreed that simplicity was not the solution, rather better conversions between different data types (varieties)
+
+3. La Beaujardière reading
+
+    Did the La Beaujardière reading "A Geodata Fabric for the 21st Century"
+
+4. Discussion 8 in class
+
+    Participated in discussion 8 during class.  
+
+
+## Up Next 
+
+1. (acutally) catch up on quizzes
+2. Create an Earthdata account
+3. Work on journal 9 
+4. Discussion 9
+5. sandbox challenge 5
+
+---
+
+# Week 7
+
+## Summary of Work
+
+* Went to class
+* Posted Discussion 6
+* Sarafanov et al. reading
+* Sparse data challenge
+* Posted Discussion 7
+
+## Overview of Tasks
+
+1. Went to class 
+
+    Attended class in person Monday, class was off Wednesday
+
+2. Posted discussion 6 
+
+    Posted discussion 6 on visualization 
+
+3. Sarafanov et al. reading
+
+    Did the Sarafanov et al. reading 
+
+4. Sparse data challenge
+
+    Did the sparse data challenge with Ben Sharrer.  
+
+5. Discussion 7
+
+    Wrote a response for the discussion 7 for the sparse data challenge I did with a partner. Inclulded details of how work was split up as well as challenges.
+
+
+## Up Next 
+
+1. Work on Quizzes
+2. The four V's challenge.
+3. Discussion 8
+4. Jounral 8
+
+---
+
 # Week 6
 
 ## Summary of Work
