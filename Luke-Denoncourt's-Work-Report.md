@@ -171,3 +171,21 @@ The process of gapfilling I would not think is uncommon since there are always c
 What is the challenge?
 
 Data Science faces numerous problems with the introduction of Big Data. Specifically, we are concerned with volume, variety, velocity, variability, and veracity. We need to change how we store our data, how we access it, and how we analyze it. While computing speed and storage space has increased over time, numerous data science fields are generating orders of magnitude more data and are grappling with unstructured data, which can't easily be analyzed or stored. 
+
+***
+
+### Date: 10/27/2021
+
+**Summary:**
+
++ I worked with HDF5 files and going through the readings on the topic. I made sure to update the class repository that has the read and write HDF5 files.
+
+**In the future:**
+
++ Continue thinking about project. Perhaps visualizing changing in political districts after census data is released and visualizing how often those stay the same political party afterwards. Basically visualizing gerrymandering.
+
+**Question of the week:** 
+
+What attributes?
+
+I think important attributes are authorship, general purpose of the repository, and any additional information deemed pertinent based upon the specific project.  
