@@ -1,3 +1,75 @@
+# 2021-10-025 | Week 8
+
+### Activity Log
+
+* 
+
+### Activity Summaries
+
+1. 
+
+    C
+
+
+### Up Next
+
+- [ ] 
+
+
+
+# 2021-10-18 | Week 7
+
+### Activity Log
+
+* 
+
+### Activity Summaries
+
+1. 
+
+    C
+
+
+### Up Next
+
+- [ ] 
+
+
+# 2021-10-11 | Week 6
+
+### Activity Log
+
+* 
+
+### Activity Summaries
+
+1. 
+
+    C
+
+
+### Up Next
+
+- [ ] 
+
+
+# 2021-10-04 | Week 5
+
+### Activity Log
+
+* 
+
+### Activity Summaries
+
+1. 
+
+    C
+
+
+### Up Next
+
+- [ ] 
+
 # 2021-09-27 | Week 4
 
 ### Activity Log
