@@ -1,3 +1,22 @@
+# 10/28/2021 - Week 9
+### Summary of Work
+- Sandbox 5
+- Learn [HDF5](https://spatial-data-discovery.github.io/learning-hdf.html)
+- Discussion 9
+
+### Overview of Tasks
+- *Sandbox 5*: Attempted to complete Sandbox 5. I had success reading and outputting the data in the ASCII raster file, but had some more issues obtaining the .png file in QGIS. I struggled to switch the GeoCRS of the raster data for a while, and am not 100% confident I did it properly.
+- *Learn [HDF5](https://spatial-data-discovery.github.io/learning-hdf.html)*: I spent a lot of time reviewing the PowerPoint about the HDF5 file format to be able to complete Sandbox 5
+- *Discussion 9*: Completed Discussion 9, talking about the benefits and weaknesses of the HDF5 format, and how they are useful in the deep learning field. 
+
+### Next Steps
+- Quiz 9
+- Discussion 10
+- Quiz 10
+
+### Question of the Week
+**What attributes?**: I think it is better to have too many attributes than too little. This is because you would rather someone have unused data than to have them constantly email you with questions about the dataset so they can analyze it properly. Personally, I think it would be good practice to put information about who created the dataset in the root, and then more data-specific attributes as close to the data it describes as possible. 
+
 # 10/21/2021 - Week 8
 
 ### Summary of Work
