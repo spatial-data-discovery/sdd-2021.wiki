@@ -1,3 +1,19 @@
+# Week 8 (Oct 18) 
+
+**Summary:**
+*Fall Break/Geospatial Data Sciencee*
+
+**What I did this week:**
+
+1. Discussion on Geospatial Data Science. Looked into specifically the problem of variability in geospatial datatypes. 
+2. Quiz 6
+
+**What I will do next week** 
+1. Quiz 7 and 8
+
+**Question: What's the challenge?**
+In discussion 8, my group was tasked with looking at variability as one of the challenges in geospatial data science. One of the problems that we identified from the reading was that there are many data formats and datasets that are often difficult or impossible to integrate with each other. One of the potential solutions to this is to make a standard datatype that everybody uses. However, we realized this was a bad idea because each data type serves a specific purpose and is good for certain types of data. We wouldn't want to compromise on the data just to standardize things. Because of this, our solution was instead to make a good API that can support **conversion** between datatypes more easily. That way, data can be stored in the type that it is best supported, but easily integrated with other types after converted. 
+
 # Week 7 (Oct 11) 
 
 **Summary:**
