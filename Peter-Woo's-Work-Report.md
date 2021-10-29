@@ -1,3 +1,54 @@
+# 2021-10-25 Week 8
+
+### Summary
+
+* Introduction to HDF Files
+* Discussion 8
+
+### Overview and Reflection
+
+We began our discussion of HDF files. This was my first introduction to HDF files, and I am still getting familiar with it. Completing the sandbox challenge will probably give me an opportunity to work with the file. I have been a little behind with the quizzes, and I plan on getting a lot of them done this weekend. 
+
+### Up Next
+
+* Quizzes
+* Sandbox 5 
+
+- - - 
+
+# 2021-10-18 Week 7
+
+### Summary
+
+* Discussion 8
+
+### Overview and Reflection 
+
+I enjoyed this discussion. Examining the various issues in the field of data science and researching its current state was interesting and I felt like I've learned a lot. My group focused on velocity, and I was not aware that the state of the art services are actually not very efficient/fast. 
+
+### Up Next 
+* Quiz 6
+* Quiz 7 
+* Sandbox 5
+
+- - - 
+
+# 2021-10-11 Week 6
+
+### Summary
+
+* Sparse Data Challenge
+
+### Overview and Reflection 
+
+The sparse data challenge was an interesting experience. My partner and I first tried to look for existing methods of filling in missing data and use that, given the time limitations. However, after doing a little bit of research, we figured that there wasn't an appropriate implementation online. We began coding a script that would do perform the necessary task, but did not get to finish it. I wish we could have had more time, since I thought the method that my partner came up with (and the code) was very effective. 
+
+### Up Next 
+
+* Discussion 8
+
+- - - 
+
 # 2021-10-04 Week 5
 
 ### Summary
@@ -8,8 +59,10 @@
 
 ### Overview and Reflection 
 
-### Up Next
+I was able to complete Sandbox 2 with a lot of help from the sources that Professor Davis posted. I initially had a lot of trouble conceptualizing how I was going to pull the coordinates, but I eventually was able to figure everything out with the help of those sources. It felt very satisfying being able to visualize the final product of the assignment on a map. 
 
+### Up Next
+* Sandbox 4
 - - - 
 
 # 2021-09-27 Week 4
@@ -23,6 +76,7 @@
 
 ### Overview and Reflection 
 
+I was very behind with uploading my utility script and podcast, but I have them up now. I borrowed from one of the first scripts I've ever written and changed a couple things. I enjoyed looking through everyone else's scripts and testing them out myself. 
 
 ### Up Next
 * Sandbox 2
