@@ -1,3 +1,19 @@
+# Oct. 30th, 2021
+
+### Weekly activity log
+* Discussion 9 (~20 minutes)
+* Readings (~20 min)
+* Quiz 7 and 8 (~1.5 hours)
+
+### Activity summary
+Our class material this week covered hdf5 files, what they are, how to write them and how to read them. It is still a bit difficult for the to see how they can be very useful since we haven't applied how they are most useful, right now they mostly just seem to be a complex way to store files. 
+
+### Up next
+1. Reading
+2. Discussion 10
+3. Quiz 9
+
+----------------
 # Oct. 22nd, 2021
 
 ### Weekly activity log
