@@ -1,10 +1,40 @@
+# **October 31th 2021**
+* Worked on sandbox challenge 
+
+**Explanation of Activities**
+Absent on Monday. In-class free time to work on sandbox challenge 
+
+**Upcoming tasks**
+* Sandbox Challenge
+
+# **October 24th 2021**
+* Learned more about GIS and how to use it
+* Discussion on using the 5 V's for big data 
+
+**Explanation of Activities**
+I started by learning and reading about spatial data. I was the scribe for the discussion.
+
+**Upcoming tasks**
+* Quiz 6
+* Quiz 5
+
+# **October 17th 2021**
+* Learned more about GIS 
+* Sparse Data Challenge 
+
+**Explanation of Activities**
+I started by learning about GIS. I then worked with my partner on the Sparse Data Challenge. We used the mean value to find the missing pixel values.
+
+**Upcoming tasks**
+* Quiz 5
+
 # **October 10th 2021**
 * Learned more about GIS and how to use it
 * Discussion on using GIS
 * Posted Raster data
 
 **Explanation of Activities**
-I started by making learning about GIS. I then posted my raster data file on GitHub. I participated in the class discussion on GIS on Wednesday.
+I started by learning about GIS. I then posted my raster data file on GitHub. I participated in the class discussion on GIS on Wednesday.
 
 **Upcoming tasks**
 * Discussion 5
