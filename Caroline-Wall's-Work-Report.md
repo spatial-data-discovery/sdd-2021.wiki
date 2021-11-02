@@ -1,3 +1,21 @@
+### 11/1/21 - Week 9
+
+#### Summary
+* Sandbox 6 (~45 mins)
+* Discussion 9 (~30 mins)
+* Quiz 9 (~1 hr)
+
+#### Overview
+This week I focused on Quiz 9 and Sandbox 5. As the quizzes are getting longer, it’s getting a bit harder to keep up with them, so I spent more time trying to go through it, especially working on the questions related to the HDF5 format. For Sandbox 5, I used the hdf_read.py file and what we discussed in class to get started and then I spent my time figuring out how to write the raster data in a new .asc file. I also worked on Discussion 9, thinking about the positives and negatives of the HDF5 file format.
+
+#### Question of the Week: What attributes?
+The raster data within sandbox5.hdf included attributes that corresponded with the heading of the typical ASCII raster format, including ncols, nrows, cellsize, etc. as well as an attribute labelled "crs," which means coordinate reference system, so it includes information like the geographic coordinate system and the units used. These attributes made it easier to understand what exactly the data was meant to look like and what it signifies, and it was vital information in creating the ASCII raster file.
+
+#### Up Next
+* Sandbox 6
+* Discussion 10
+* Quiz 10
+
 ### 10/25/21 - Week 8
 
 #### Summary
