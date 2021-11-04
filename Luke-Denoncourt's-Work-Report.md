@@ -189,3 +189,21 @@ Data Science faces numerous problems with the introduction of Big Data. Specific
 What attributes?
 
 I think important attributes are authorship, general purpose of the repository, and any additional information deemed pertinent based upon the specific project.  
+
+***
+
+### Date: 11/4/2021
+
+**Summary:**
+
++ I familiarized myself with hdf_read and hdf_write.
+
+**In the future:**
+
++ Project data could be census data of race for the state of North Carolina and compare to how districts are redrawn and win rate of political parties to visualize gerrymandering. These data should be available. 
+
+**Question of the week:** 
+
+What dimensions?
+
+Dimensions are what factors you are measuring in you data. However, in spatial data, two dimensions are normally required to plot location on a map. 3 dimensions are possible if also plotting elevation. The number of dimensions to plot where something is and then describe in a specific way what measured value is happening leads to a dataset of increasing dimensions.   
