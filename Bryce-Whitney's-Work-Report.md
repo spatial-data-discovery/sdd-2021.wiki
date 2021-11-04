@@ -1,3 +1,22 @@
+# 11/04/2021 - Week 10
+### Summary of Work
+- Learn [NetCDF](https://spatial-data-discovery.github.io/learning/netcdf/index.html#/)
+- Sandbox 6
+- Discussion 10
+
+### Overview of Tasks
+- *Learn [NetCDF](https://spatial-data-discovery.github.io/learning/netcdf/index.html#/)*: Learned about the NetCDF file format and how it is similar and different compared to the HDF5 file format. 
+- *Sandbox 6*: Completed Sandbox 6 where I transferred the EVI data into a NetCDF file
+- *Discussion 10*: Completed Discussion 10 by converting my sandbox 3 ASCII raster data into a NetCDF file, and then reviewed professor Davis' file
+
+### Next Steps
+- Project Idea
+- Quiz 9
+- Quiz 10
+
+### Question of the Week
+**What dimensions?**: Dimensions are critical to NetCDF files to help users understand what the data is representing. One of the most useful aspects of the NetCDF file format is that one dimension can be infinite. This allows time-series data to be stacked on each other indefinitely, allowing someone to easily access all of the data in one file. 
+
 # 10/28/2021 - Week 9
 ### Summary of Work
 - Sandbox 5
