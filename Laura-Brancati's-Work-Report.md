@@ -1,3 +1,18 @@
+# Nov. 5th, 2021
+
+### Weekly activity log
+* Readings (~20 min)
+* Quiz 9 (~1 hour)
+
+### Activity summary
+Our class material this week covered NetCDF5 files, what they are, how to write them and how to read them. It is still a bit difficult for me to see how they can be very useful since we haven't applied how they are most useful, right now they mostly just seem to be a complex way to store files. I don't really see myself using these, probably even less than hdf5 files. 
+
+### Up next
+1. Reading
+2. Discussion 10
+3. Quiz 10
+
+----------------
 # Oct. 30th, 2021
 
 ### Weekly activity log
