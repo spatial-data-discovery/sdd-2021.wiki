@@ -1,3 +1,39 @@
+# Week 10 (Nov 1) 
+
+**Summary:**
+*NetCDF File Format*
+
+**What I did this week:**
+
+1. Learned to create NetCDF files
+2. Quiz 9
+3. Discussion 9
+
+**What I will do next week** 
+1. Quiz 10
+2. Discussion 10
+
+**Question: What dimensions?**
+Setting dimensions in a NetCDF file is nice because it helps to load and store data in a more optimized way. However it is not great if you don't know the size of your data ahead of time or if you predict it to change in more than one dimension. 
+
+# Week 9 (Oct 25) 
+
+**Summary:**
+*HDF5 File Format*
+
+**What I did this week:**
+
+1. Learned to create HDF5 files
+2. Quiz 7 and 8
+3. Discussion 8
+
+**What I will do next week** 
+1. Quiz 9
+2. Discussion 9
+
+**Question: What attributes?**
+Attributes are an easy way to get information about a file without having to look at all the data. 
+
 # Week 8 (Oct 18) 
 
 **Summary:**
