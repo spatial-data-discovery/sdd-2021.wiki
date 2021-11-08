@@ -1,3 +1,20 @@
+### 11/08/2021
+
+### Summary
+The class has changed professors and we are now changing pace. We will be going over QGIS. This is a good change as we will review the project details. Additionally, I had a lot of exams in my other classes which I had to focus on. Looking forward to working on the project coming up. 
+
+* Discussion Posts
+  * (~ 50 mins)
+* Readings for class
+  * (~ 60 mins)
+* Starting work on old Sandbox activity
+  * (~ 55 mins)
+* Journal entry 
+  * (~ 45 mins)
+
+
+***
+
 ### 09/26/2021
 
 ### Summary
