@@ -12,6 +12,11 @@ The class has changed professors and we are now changing pace. We will be going 
 * Journal entry 
   * (~ 45 mins)
 
+### Up Next
+
+* Finishing the quizzes 
+* Looking at project questions
+* Working on project proposal submission
 
 ***
 
