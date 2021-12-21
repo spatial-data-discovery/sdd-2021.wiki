@@ -6,6 +6,40 @@ Git Cheat Sheets
 
 ***
 
+## Week 15
+
+#### Summary
+- Presented the summary of the final project
+- Finished the write up for the final project
+
+#### Overview
+1. Created a simple slides for the final project that has a brief summary of my research and the research methods I've used. 
+2. Wrote a more in-depth paper on my final paper. Since my project was not finished at the day of the presentation, the writings have more information. 
+3. Wrote an instruction on how to replicate the research result I have achieved. 
+
+#### Upcoming
+- [x] Present a short summary on the presentation.
+- [x] Finish writing the research paper. 
+- [x] Finish writing the instruction to replicate the research. 
+
+***
+
+## Week 11
+
+#### Summary
+- Learned the basics of QGIS
+- Submitted the proposal for the final project
+
+#### Overview
+1. After the professor Dan has taken over the class, we learned the basics of QGIS and simple geospatial analysis methods, such as zonal statistics. 
+2. Researched datasets that are available on the internet, and came up with a research questions for the final project.
+
+#### Upcoming
+- [x] Search datasets available on the internet. 
+- [x] Develop a research proposal appropriate for the class. 
+
+***
+
 ## Week 3
 
 #### Summary
@@ -19,8 +53,8 @@ Git Cheat Sheets
 3. Updated the CONTRIBUTORS.txt file and created a new Python file to do option A for the Sandbox.
 
 #### Upcoming
-- [ ] Write utility script
-- [ ] Record short podcast explaining the utility script
+- [x] Write utility script
+- [x] Record short podcast explaining the utility script
 
 #### Response: What is utility?
 
@@ -44,9 +78,9 @@ Git Cheat Sheets
 
 #### Upcoming
 
-- [ ] Response to Discussion 2
-- [ ] Finish to Sandbox 1
-- [ ] Draft "About Coder" page
+- [x] Response to Discussion 2
+- [x] Finish to Sandbox 1
+- [x] Draft "About Coder" page
 
 #### Response: What is Spatial?
 
@@ -70,4 +104,4 @@ Spatial is something related to space. It is not limited to geographical locatio
 
 #### Upcoming
 
-- [ ] Response to Discussion 1
+- [x] Response to Discussion 1
